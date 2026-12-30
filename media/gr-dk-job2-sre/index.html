@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SREの代行スカウト、呼び出し当番をどう書くか社内で決める｜Green運用代行</title>
+<meta name="description" content="SREのスカウトを代行と作る前に、呼び出し当番をどこまで書くかを社内で決めます。状況別の書き方、決める人と話し合いの例、障害の振り返りを外に出せる材料に直す手順、返信の分担を整理します。">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B1A32">
+<link rel="canonical" href="https://greenunyou.com/media/gr-dk-job2-sre/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社エージェントベスト">
+<meta property="og:title" content="SREの代行スカウト、呼び出し当番をどう書くか社内で決める｜Green運用代行">
+<meta property="og:description" content="SREのスカウトを代行と作る前に、呼び出し当番をどこまで書くかを社内で決めます。状況別の書き方、決める人と話し合いの例、障害の振り返りを外に出せる材料に直す手順、返信の分担を整理します。">
+<meta property="og:url" content="https://greenunyou.com/media/gr-dk-job2-sre/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://greenunyou.com/images/media/gr-dk-job2-sre.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/media/assets/media.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://greenunyou.com/media/gr-dk-job2-sre/"},"url":"https://greenunyou.com/media/gr-dk-job2-sre/","headline":"SREの代行スカウト、呼び出し当番をどう書くか社内で決める","description":"SREのスカウトを代行と作る前に、呼び出し当番をどこまで書くかを社内で決めます。状況別の書き方、決める人と話し合いの例、障害の振り返りを外に出せる材料に直す手順、返信の分担を整理します。","datePublished":"2026-12-18","dateModified":"2026-12-30","inLanguage":"ja","image":"https://greenunyou.com/images/media/gr-dk-job2-sre.jpg","author":{"@type":"Person","name":"松岡 良次","url":"https://www.agent-best.net/profile/","jobTitle":"代表取締役","worksFor":{"@id":"https://www.agent-best.net/#organization"},"sameAs":["https://x.com/r_matsuoka0919","https://www.facebook.com/ryouji.matsuoka919","https://www.linkedin.com/in/%E8%89%AF%E6%AC%A1-%E6%9D%BE%E5%B2%A1-87bb9851/","https://note.com/ryouji_matsuoka"]},"publisher":{"@type":"Organization","@id":"https://www.agent-best.net/#organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/","logo":{"@type":"ImageObject","url":"https://greenunyou.com/logo.png"}}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://greenunyou.com/"},{"@type":"ListItem","position":2,"name":"記事","item":"https://greenunyou.com/media/"},{"@type":"ListItem","position":3,"name":"職種別","item":"https://greenunyou.com/media/role/"},{"@type":"ListItem","position":4,"name":"SREの代行スカウト、呼び出し当番をどう書くか社内で決める","item":"https://greenunyou.com/media/gr-dk-job2-sre/"}]}]</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
+<script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments)}
+  gtag('js',new Date());
+  gtag('config','G-1XXMP8Y1B4');
+</script>
+<script src="/media/assets/media.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="株式会社エージェントベスト">
+      <img class="brand-logo" src="/logo.png" alt="株式会社エージェントベスト" width="508" height="120">
+      <span class="brand-sub">Green運用代行</span>
+    </a>
+    <nav class="nav-links">
+      <a href="/#service">サービス</a>
+      <a href="/#price">料金</a>
+      <a href="/media/">記事</a>
+    </nav>
+    <a class="btn btn-primary cta-mini" href="#consult" data-cta="nav">無料相談</a>
+  </div>
+</header><nav class="ctabs" aria-label="カテゴリ"><div class="wrap"><div class="ctabs__in"><a href="/media/">すべて</a><a href="/media/plan/">プランと費用</a><a href="/media/kyujin/">求人票</a><a href="/media/scout/">スカウト文面</a><a href="/media/role/" class="on">職種別</a><a href="/media/industry/">業界・規模・地域</a><a href="/media/trouble/">困りごと</a><a href="/media/unyou/">日々の運用</a><a href="/media/tag/">タグ</a></div></div></nav><div class="wrap art-layout">
+<main class="article">
+  <nav class="breadcrumb" aria-label="パンくず"><a href="/">ホーム</a><span aria-hidden="true">/</span><a href="/media/">記事</a><span aria-hidden="true">/</span><a href="/media/role/">職種別</a></nav>
+  <img class="eyecatch" src="/images/media/gr-dk-job2-sre.jpg" alt="" width="1200" height="630">
+  <h1>SREの代行スカウト、呼び出し当番をどう書くか社内で決める</h1>
+  <p class="meta">
+    <a class="meta-hub" href="/media/role/">職種別</a><span class="meta-theme">運用代行の職種別</span>
+    <span class="meta-date">更新日 2026/12/30</span>
+  </p>
+  <nav class="toc" aria-label="目次"><p class="toc__t">目次</p><ol><li><a href="#h1">書き方は、社内の状況で四つに分かれる</a></li><li><a href="#h2">決める場には、当番に出ている人を入れる</a></li><li><a href="#h3">段落は「今の形・直していること・任せること」で作る</a></li><li><a href="#h4">障害の振り返りは、三つの欄に写して渡す</a></li><li><a href="#h5">翌日と手当は、決まりと運用を分けて書く</a></li><li><a href="#h6">経歴の読み方も、当番の書き方に合わせる</a></li><li><a href="#h7">返信で当番を聞かれたときは、決めた範囲で返す</a></li><li><a href="#h8">当番の形が変わったら、段落を差し替える</a></li><li><a href="#h9">よくある質問</a></li></ol></nav>
+  <div class="body">
+<p>SREのスカウトを代行に任せる前に、<strong>呼び出し当番をスカウトにどこまで書くかを、社内で決めてください。</strong> 当番があるなら伏せず、今の形と減らすための取り組みを一つの段落にします。決めないまま頼むと、代行会社は触れずに済ませるか、「負担は少なめ」と無難にぼかすことになります。監視の通知で夜に起こされてきた人は、その空白を見落としません。</p>
+
+
+<h2 id="h1">書き方は、社内の状況で四つに分かれる</h2>
+<p>当番の段落は、良く見せる工夫より、状況に合う型を選ぶことが先です。</p>
+<div class="tw"><table><thead><tr><th>社内の状況</th><th>文面の一文（例）</th><th>続けて書くこと</th></tr></thead><tbody><tr><td>当番があり、記録もある</td><td>夜間と休日は当番制です。直近3か月の対応は○回でした</td><td>主な原因と、次に直すもの</td></tr><tr><td>当番はあるが、記録がない</td><td>夜間は当番で対応しています。回数の記録は取り始めたところです</td><td>記録を何に使うか</td></tr><tr><td>決まった当番がなく、気づいた人が出る</td><td>今は当番の決まりがなく、通知に気づいた担当が対応しています</td><td>この形を変えたいか</td></tr><tr><td>夜間は対応しない運用</td><td>通知は翌営業日に確認します。夜間の呼び出しはありません</td><td>例外があるかどうか</td></tr></tbody></table></div>
+<p>三つ目の会社は、「当番なし」と書かないでください。決まりがないだけで、呼ばれる可能性は残ります。候補者にとっては、当番表があるより重い状況に見えることもあります。それを直す仕事を任せたいなら、その意思を書きます。</p>
+<p>回数の数え方と、記録がないときの集め方は<a href="/media/gr-dk-job-sre/">呼び出しの頻度を代行に伝える手順</a>で説明しています。ここから先は、数えた結果をどう書くと決めるかの話です。</p>
+<h2 id="h2">決める場には、当番に出ている人を入れる</h2>
+<p>当番の書き方は、採用の担当だけでは決められません。開発の責任者と、実際に呼び出しを受けている人の三者で、短く話し合います。決めるのは次の四点です。</p>
+<ol><li>回数を文面に出すか。出すなら、期間と数え方</li><li>当番の人数を出すか。交代の有無だけにするか</li><li>手当と翌日の扱いを、スカウトに書くか求人票に置くか</li><li>入る人が当番に加わる時期と、その前の慣らし方</li></ol>
+<p>話し合いでは、次のような食い違いが出ることがあります（例）。</p>
+<blockquote><p>採用の担当：回数を書くと、敬遠されませんか。</p><p></p><p>インフラの担当：書かないで入ってもらって、最初の月に驚かれる方が困ります。</p><p></p><p>開発の責任者：回数は出しましょう。半分が同じ処理の失敗なので、直す仕事として書けます。</p></blockquote>
+<p>この三者のやり取りから決まるのは、「回数を出し、原因を仕事として書く」です。結論と一緒に、数えた日も残します。</p>
+<p>手当や深夜勤務、待機時間の扱いは、就業規則と法令に関わります。文面に載せる前に、社会保険労務士や労働局に確認してください。決まっていない手当を「検討中」と匂わせる書き方は避けます。</p>
+<p>話し合いで決まらなかった点は、「文面には書かない」か「未定と書く」かを選んで終えます。結論が出ないまま代行に渡すと、代行会社が無難な言葉で埋めることになります。渡す紙には、書くこと、書かないこと、聞かれたら面談で話すことの三つを分けて残してください。</p>
+<p>当番に出ている人が話し合いに参加できない場合は、事前に二つ聞いておきます。最近いちばん困った呼び出しは何か、入る人に先に知っておいてほしいことは何かです。答えは文面にそのまま載せず、段落が実情とずれていないかを確かめる材料にします。できあがった段落は、その人にも読んでもらいます。</p>
+<p>当番に入る時期が人の慣れ方で変わる会社は、何ができたら入るのかを書きます。「主な手順を一度ずつ担当者と実施してから」（例）のような条件があれば、候補者は準備の道筋を想像できます。条件がまだないなら、入社後に相談して決めると伝えます。</p>
+<aside class="cta-inline">
+  <p>当番をどこまで文面に出すか、社内の話し合いの論点整理から手伝います。</p>
+  <a href="#consult" data-cta="inline">運用の相談をする</a>
+</aside>
+<h2 id="h3">段落は「今の形・直していること・任せること」で作る</h2>
+<p>決めた内容は、三つの文にします。</p>
+<div class="tw"><table><thead><tr><th>順番</th><th>書くこと</th><th>例</th></tr></thead><tbody><tr><td>今の形</td><td>誰が、いつ受けるか</td><td>夜間の最初の連絡は、インフラの担当が交代で受けます</td></tr><tr><td>直していること</td><td>済んだ対応を一つ</td><td>確認だけで終わる通知の整理を始めました</td></tr><tr><td>任せること</td><td>次の一手</td><td>失敗の多い夜間の処理の作り直しを、一緒に進めてください</td></tr></tbody></table></div>
+<p>真ん中の文がない会社は、無理に作らないでください。「整理はこれからです」と書けば足ります。始めてもいない改善を進行中にすると、面談で具体的な質問に答えられません。</p>
+<p>直す前と後の例です。</p>
+<blockquote><p>直す前：当番制ですが負担は軽めで、安心して働けます。</p></blockquote>
+<blockquote><p>直した後（例）：夜間の呼び出しは当番で受けています。原因の中心は一括処理の失敗で、作り直しはまだ手つかずです。ここを最初にお任せしたいと考えています。</p></blockquote>
+<p>「負担は軽め」「安心」は、読み手が確かめられない言葉です。直した後の文は、良い状態を約束していませんが、入社してから何をするかが分かります。</p>
+<h2 id="h4">障害の振り返りは、三つの欄に写して渡す</h2>
+<p>当番の段落を支えるのは、会社が障害とどう向き合っているかです。振り返りの記録を書いている会社は、それをそのまま代行に渡さず、別の紙に写します。</p>
+<div class="tw"><table><thead><tr><th>元の記録にあること（仮）</th><th>写す欄</th><th>代行に渡す文</th></tr></thead><tbody><tr><td>特定の日の、設定変更の誤りで画面が表示されず</td><td>起きたことの種類</td><td>設定の変更が原因の停止があった</td></tr><tr><td>変更の前に二人で確認する手順を追加</td><td>変えたこと</td><td>変更前の確認を二人で行う形にした</td></tr><tr><td>自動で戻す仕組みは未着手</td><td>まだ変えていないこと</td><td>変更を自動で戻す仕組みを作りたい</td></tr></tbody></table></div>
+<p>写すときに消すのは、日時、顧客名、接続先、担当者の名前です。構成図や手順書は渡しません。代行会社が文章を書くのに要るのは、出来事の種類と、その後の動きです。</p>
+<p>三つ目の欄が、そのまま候補者への依頼になります。ここが空なら、困りごとがないのではなく、書き留めていないだけかもしれません。当番の人に「次に同じ通知が来たら、何があれば寝ていられますか」と聞くと、候補が出ます。</p>
+<p>記録がない会社は、直近の一件を口頭で聞き、同じ三つの欄を埋めれば始められます。</p>
+<h3 class="insight">エージェントベストの見解</h3>
+<p>振り返りの材料では、うまく直せた話だけを選ばないことを勧めます。直った話は実績になりますが、入る人が取り組む仕事は残った方にあります。「まだできていない」を一つ書ける会社は、面談でも具体的な相談ができます。ただし、攻撃に使えそうな弱い箇所は別です。仕事の分野として書くにとどめ、詳しい内容は選考が進んでから責任者が話す形が安全です。</p>
+<h2 id="h5">翌日と手当は、決まりと運用を分けて書く</h2>
+<p>回数の次に聞かれやすいのが、呼ばれた翌日の働き方と手当です。ここは、書面の決まりと、実際のやり方がずれていることがあります。代行に渡す前に、二つを並べます。</p>
+<div class="tw"><table><thead><tr><th>項目</th><th>決まりがある場合の文（例）</th><th>運用だけの場合の文（例）</th></tr></thead><tbody><tr><td>翌日の出社</td><td>深夜に対応した翌日の扱いは、就業規則に定めています</td><td>今は本人の判断で遅く出ています。決まりはこれから作ります</td></tr><tr><td>手当</td><td>当番の手当があります。条件は求人票に記載しています</td><td>手当の制度はまだありません</td></tr><tr><td>休日の対応後</td><td>代わりの休みの取り方を定めています</td><td>担当と責任者の相談で決めています</td></tr></tbody></table></div>
+<p>右の列を、左の列の言い方に直してはいけません。「遅く出ている人がいる」と「遅く出られる制度がある」は別のことです。</p>
+<p>手当がない会社は、スカウトで手当に触れなくても構いません。ただし、聞かれたら「ありません」と答えます。検討していると言えるのは、実際に誰かが検討している場合だけです。</p>
+<p>スカウトに置くのは、翌日の扱いを一文までにします。詳しい条件を並べると、仕事の話が後ろに押し出されます。条件の全体は求人票に書き、面談で担当者が同じ内容を話せるようにします。</p>
+<p>決まりを作る途中の会社は、誰がいつまでに決めるかが言えると説得力が出ます。言えないなら、期限は書かないでください。入社の時点で決まっていなければ、約束を破った形になります。</p>
+<p>この整理をすると、当番に出ている人の不満が見えることもあります。採用の文面を整える前に直せる点があれば、先に直してください。新しく入る人は、同じ当番表に並ぶ同僚から実情を聞きます。文面の説明と同僚の話が合うことが、入社後の定着を支えます。</p>
+<h2 id="h6">経歴の読み方も、当番の書き方に合わせる</h2>
+<p>文面に「呼び出しの原因を減らしたい」と書くなら、代行に探してもらうのは減らした経験です。書き方の型ごとに、拾う記述を指定します。</p>
+<ul><li>記録がある会社：通知の基準を見直した、同じ障害の再発を止めた</li><li>記録がない会社：監視や記録の仕組みを最初から整えた</li><li>当番が決まっていない会社：当番表と連絡の順番を作った、手順書でほかの人も出られるようにした</li></ul>
+<p>書き出しでは、その経験と自社の困りごとを一文で結びます。「通知の基準を見直されたご経験を拝見し、当社の夜間の通知についてご相談したく連絡しました」という形です（例）。肩書が運用担当でも、この記述があれば声をかける候補です。</p>
+<p>夜間対応を避けたい事情は、経歴からは分かりません。年齢や家族の状況を推測して送る相手を絞る指示は、代行に出さないでください。文面に当番を正直に書けば、合うかどうかは本人が判断できます。文面全体の型は<a href="/media/gr-sre-scout/">SREへのスカウト文面の作り方</a>を参考にしてください。</p>
+<h2 id="h7">返信で当番を聞かれたときは、決めた範囲で返す</h2>
+<p>返信の係は、月額プランでは当社、完全成果報酬プランでは企業側です。どちらでも、三者で決めた内容を紙にして渡し、そこから外れる答えを作らないようにします。</p>
+<div class="tw"><table><thead><tr><th>届く質問（例）</th><th>返し方（例）</th></tr></thead><tbody><tr><td>当番は月に何日ですか</td><td>今の体制での実情と、入社後に変わる予定の有無を伝える</td></tr><tr><td>入社してすぐ当番に入りますか</td><td>決まっていれば時期を、未定ならこれから相談すると伝える</td></tr><tr><td>当番を断れますか</td><td>返信で判断せず、面談で責任者が説明する</td></tr><tr><td>通知は減っていますか</td><td>数えた期間の範囲で答える</td></tr></tbody></table></div>
+<p>都合の悪い質問ほど、先に答えの担当を決めておきます。勤務の条件に関わる答えは、約束として受け取られます。言い切れない内容は、面談で条件を示すと伝えてください。返信まで任せるかどうかは<a href="/media/gr-vs-getsugaku/">返信の分担から選ぶプラン</a>で比べられます。</p>
+<p>返信で聞かれた内容は、当番の会議に戻してください。同じ質問が続くのは、段落に足りない所があるからです。翌日の扱いを何度も聞かれるなら一文を足し、回数の意味を聞かれるなら数え方を添えます。当番に出ている人には、どんな答えを返したかを共有します。面談で同席したときに、返信と違う説明になるのを防げます。</p>
+<p>面談にインフラの担当が出る場合は、夜の対応について個人の感想を聞かれることもあります。良い話だけをするよう頼まないでください。大変な点と、それを減らすために動いていることを、本人の言葉で話してもらうほうが、入社後の食い違いは小さくなります。話しにくい事情がある担当には無理に同席を求めず、責任者が説明します。</p>
+<p>候補者が当番に入れない事情を伝えてきた場合は、返信の係だけで可否を決めません。日中の役割で迎えられるのか、当番の分担を変えられるのかを、開発の責任者と当番の担当で確かめます。特別な扱いを約束すると、ほかの人の回数が増えることもあるためです。答えが出る時期を伝え、決まった内容は条件として書面に残してください。</p>
+<aside class="cta-inline">
+  <p>当番の段落の下書きと、返信の答え方をまとめて確認できます。</p>
+  <a href="#consult" data-cta="inline">無料で相談する</a>
+</aside>
+<h2 id="h8">当番の形が変わったら、段落を差し替える</h2>
+<p>当番の書き方は、一度決めて終わりではありません。次の変化があれば、配信中の段落を見直します。</p>
+<ol><li>当番に入る人数が増えた、または減った</li><li>原因として書いた処理を直し終えた</li><li>大きな移行や公開で、呼び出しの出方が変わった</li></ol>
+<p>直し終えた仕事を「お任せします」のまま送ると、面談で別の仕事を説明することになります。二つ目が起きたら、振り返りの三つの欄を開き、次の「まだ変えていないこと」に入れ替えます。人数が減った場合は、反映を後回しにしないでください。重くなった事実を知らずに入社した人は、早い時期に不信を持ちます。</p>
+<h3 class="insight">エージェントベストの見解</h3>
+<p>当番の話で社内の意見がまとまらないときは、「入社した人が最初の当番の夜に読んで、だまされたと思わないか」を基準にする方法があります。数字を出すかどうかで迷っても、この基準なら、伏せる理由と出す理由を並べて比べられます。出せない事情があるなら、いつ、誰から話すかを決めて、その旨を一文にしてください。何も書かないより、候補者は次の行動を選びやすくなります。</p>
+<h2 id="h9">よくある質問</h2>
+<h3>当番の回数は、スカウトと求人票のどちらに書きますか</h3>
+<p>スカウトには今の形と任せる仕事を短く置き、回数や手当の詳しい条件は求人票に寄せる分け方があります。両方に書く場合は、期間と数字をそろえてください。</p>
+<h3>当番の負担が重い状況で、送ってもよいですか</h3>
+<p>重さを隠さず、減らすために使える時間と権限を示せるなら送れます。どちらもないなら、先に通知の整理や一次対応の分担を社内で決める方が先です。</p>
+<h3>当番がないことは、強みとして前に出してよいですか</h3>
+<p>事実なら出せます。ただし、障害のときに誰が判断するのか、今後当番を作る予定があるのかを確かめてから書いてください。</p>
+<h3>代行会社が「安定稼働を支える仕事」と書き直してきました</h3>
+<p>悪い表現ではありませんが、当番の実情は伝わりません。その文は残してもよいので、誰が夜間を受けるかの一文を足してもらいます。</p>
+  </div>
+  <div class="sources"><strong>出典</strong><ul><li><a href="https://greenunyou.com/" target="_blank" rel="noopener nofollow">Green運用代行（株式会社エージェントベスト）</a></li></ul><p class="reviewed">本記事は 2026/12/30 時点の公開情報にもとづいて作成しています。</p></div>
+  <section class="consult" id="consult" aria-labelledby="consult-t">
+  <div class="consult__head">
+    <p class="consult__kick">相談無料 ／ エージェントベストのGreen運用代行</p>
+    <h2 class="consult__lead" id="consult-t">GreenでのIT・Web職の採用、手が回っていますか</h2>
+    <ul class="consult__points"><li>求人票・「気になる」・スカウト・面接調整まで、いまの運用を一緒に点検します</li><li>Green運用代行の料金は、完全成果報酬（入社1名50万円）と、月額10万円＋入社1名50万円の2プランです（税別・Greenの利用料金は別途）</li><li>エンジニア・PdM・デザイナー・ビジネス職の採用設計から相談できます</li></ul>
+    <p class="consult__svc">この記事の内容に合うサービス：<a href="/#price" data-cta="service">Green運用代行</a><span>完全成果報酬・月額＋成果報酬の2プラン</span></p>
+  </div>
+  <form class="consult__form" data-consult novalidate data-media="Green" data-from="gr-dk-job2-sre" data-title="SREの代行スカウト、呼び出し当番をどう書くか社内で決める">
+    <div class="cf-row">
+      <label><span class="cf-l">会社名<span class="req">必須</span></span><input type="text" name="company" required autocomplete="organization"></label>
+      <label><span class="cf-l">お名前<span class="req">必須</span></span><input type="text" name="name" required autocomplete="name"></label>
+    </div>
+    <label><span class="cf-l">メールアドレス<span class="req">必須</span></span><input type="email" name="email" required autocomplete="email"></label>
+    <label><span class="cf-l">ご相談内容<span class="opt">任意</span></span><textarea name="message" rows="3" placeholder="例：バックエンドエンジニアを2名採用したい。Greenで応募が集まらないので、求人票とスカウトを見直したい。"></textarea></label>
+    <p class="cf-err" role="alert"></p>
+    <button type="submit" class="btn btn-primary cf-submit">Greenでの採用を相談する →</button>
+    <p class="cf-note">相談無料 ／ 営業のお電話はしません ／ 契約期間の縛りなし ／ 厚生労働大臣許可 13-ユ-316964<br>送信いただいた情報は、お問い合わせ対応の目的にのみ利用いたします。</p>
+  </form>
+  <div class="consult__thanks" hidden>
+    <p class="consult__lead">送信しました</p>
+    <p>お問い合わせありがとうございます。内容を確認のうえ、担当者よりご連絡いたします。</p>
+    <p>お急ぎの場合は、打ち合わせの日程を直接ご予約いただけます。<br><a href="https://timerex.net/s/r_matsuoka/6666f3b5/" target="_blank" rel="noopener" data-cta="timerex">日程を選んで予約する ↗</a></p>
+  </div>
+</section>
+  <aside class="share" aria-label="シェア">
+  <span class="share-label">この記事をシェア</span>
+  <ul class="share-list">
+    <li><a class="share-btn share-btn--x" href="https://x.com/intent/post?url=https%3A%2F%2Fgreenunyou.com%2Fmedia%2Fgr-dk-job2-sre%2F&amp;text=SRE%E3%81%AE%E4%BB%A3%E8%A1%8C%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%88%E3%80%81%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%97%E5%BD%93%E7%95%AA%E3%82%92%E3%81%A9%E3%81%86%E6%9B%B8%E3%81%8F%E3%81%8B%E7%A4%BE%E5%86%85%E3%81%A7%E6%B1%BA%E3%82%81%E3%82%8B" target="_blank" rel="noopener noreferrer" data-share="x" aria-label="Xでシェア" title="Xでシェア"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></li>
+    <li><a class="share-btn share-btn--facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgreenunyou.com%2Fmedia%2Fgr-dk-job2-sre%2F" target="_blank" rel="noopener noreferrer" data-share="facebook" aria-label="Facebookでシェア" title="Facebookでシェア"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.971H15.83c-1.491 0-1.956.93-1.956 1.886v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg></a></li>
+    <li><a class="share-btn share-btn--linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgreenunyou.com%2Fmedia%2Fgr-dk-job2-sre%2F" target="_blank" rel="noopener noreferrer" data-share="linkedin" aria-label="LinkedInでシェア" title="LinkedInでシェア"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a></li>
+    <li><a class="share-btn share-btn--hatena" href="https://b.hatena.ne.jp/entry/panel/?url=https%3A%2F%2Fgreenunyou.com%2Fmedia%2Fgr-dk-job2-sre%2F&amp;btitle=SRE%E3%81%AE%E4%BB%A3%E8%A1%8C%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%88%E3%80%81%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%97%E5%BD%93%E7%95%AA%E3%82%92%E3%81%A9%E3%81%86%E6%9B%B8%E3%81%8F%E3%81%8B%E7%A4%BE%E5%86%85%E3%81%A7%E6%B1%BA%E3%82%81%E3%82%8B" target="_blank" rel="noopener noreferrer" data-share="hatena" aria-label="はてなブックマークでシェア" title="はてなブックマークでシェア"><span class="share-hb" aria-hidden="true">B!</span></a></li>
+    <li><button type="button" class="share-btn share-btn--copy" data-share="copy" data-share-url="https://greenunyou.com/media/gr-dk-job2-sre/" aria-label="リンクをコピー" title="リンクをコピー"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button></li>
+  </ul>
+  <span class="share-done" role="status" aria-live="polite"></span>
+</aside>
+  <section class="tags"><h2 class="block-title">この記事のタグ</h2><ul class="tag-cloud"><li><a href="/media/tag/%E9%81%8B%E7%94%A8%E4%BB%A3%E8%A1%8C/">運用代行</a></li><li><a href="/media/tag/SRE/">SRE</a></li><li><a href="/media/tag/%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2/">インフラエンジニア</a></li></ul></section>
+  <section class="related"><h2 class="block-title">関連記事</h2><ul class="ggrid ggrid--rel"><li class="gcard"><a href="/media/gr-dk-job-sre/"><span class="thumb"><img src="/images/media/gr-dk-job-sre.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="gcard__b"><span class="gcard__meta"><span class="gcard__cat">職種別</span><time datetime="2026-12-30">2026/12/30</time></span><span class="gcard__t">SREのスカウトは、夜間の呼び出しの頻度を代行に伝えてから書く</span></span></a></li><li class="gcard"><a href="/media/gr-dk-job2-accounting/"><span class="thumb"><img src="/images/media/gr-dk-job2-accounting.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="gcard__b"><span class="gcard__meta"><span class="gcard__cat">職種別</span><time datetime="2026-12-30">2026/12/30</time></span><span class="gcard__t">経理スカウトを代行と作る｜手作業の残りをどこまで書くか</span></span></a></li><li class="gcard"><a href="/media/gr-dk-job2-corp-it/"><span class="thumb"><img src="/images/media/gr-dk-job2-corp-it.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="gcard__b"><span class="gcard__meta"><span class="gcard__cat">職種別</span><time datetime="2026-12-30">2026/12/30</time></span><span class="gcard__t">情シスへのスカウトを代行と作る前に、社員の困りごとを一つ選ぶ</span></span></a></li><li class="gcard"><a href="/media/gr-dk-job2-cs/"><span class="thumb"><img src="/images/media/gr-dk-job2-cs.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="gcard__b"><span class="gcard__meta"><span class="gcard__cat">職種別</span><time datetime="2026-12-30">2026/12/30</time></span><span class="gcard__t">CSスカウトを代行に頼むなら、立ち上げと更新の重心を決める</span></span></a></li></ul><p class="more"><a href="/media/role/">職種別の記事をもっと見る →</a></p></section>
+  <section class="same-hub"><h2 class="block-title">職種別の他の記事</h2><ul class="art-list compact"><li><a href="/media/gr-dk-job2-designer/"><span class="art-title">UI/UXデザイナーへの代行スカウト、作品の感想は社内で一点</span><span class="art-theme">運用代行の職種別</span></a></li><li><a href="/media/gr-dk-job-designer/"><span class="art-title">UI/UXデザイナー採用の代行で、作品の評価は社内に残す</span><span class="art-theme">運用代行の職種別</span></a></li><li><a href="/media/gr-dk-job-is/"><span class="art-title">インサイドセールス採用の代行と、スカウトの送り方を約束する</span><span class="art-theme">運用代行の職種別</span></a></li><li><a href="/media/gr-dk-job-cs/"><span class="art-title">カスタマーサクセス採用の代行に、在籍者の一週間を見せる</span><span class="art-theme">運用代行の職種別</span></a></li><li><a href="/media/gr-dk-job3-call/"><span class="art-title">コールセンター採用のGreen代行は、運営を担う人に絞って頼む</span><span class="art-theme">運用代行の職種別</span></a></li><li><a href="/media/gr-dk-job2-security/"><span class="art-title">セキュリティ職の代行スカウトは、守る対象を主語にする</span><span class="art-theme">運用代行の職種別</span></a></li></ul><p class="more"><a href="/media/role/">職種別の記事一覧を見る →</a></p></section>
+  <aside class="author">
+  <p class="author__t">監修</p>
+  <p class="author__n"><a href="https://www.agent-best.net/profile/" target="_blank" rel="noopener">松岡 良次</a></p>
+  <p class="author__b">株式会社エージェントベスト代表。大手人材会社およびスタートアップ人材企業にて、IT・スタートアップ・メガベンチャー企業の採用支援に従事。独立後はIT・スタートアップ・コンサル領域に特化し、20〜30代のキャリア支援を行う。（厚生労働大臣許可 13-ユ-316964）</p>
+  <div class="author__sns"><a href="https://x.com/r_matsuoka0919" target="_blank" rel="noopener" aria-label="X（Twitter）"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.facebook.com/ryouji.matsuoka919" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.971H15.83c-1.491 0-1.956.93-1.956 1.886v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg></a><a href="https://www.linkedin.com/in/%E8%89%AF%E6%AC%A1-%E6%9D%BE%E5%B2%A1-87bb9851/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a><a href="https://note.com/ryouji_matsuoka" target="_blank" rel="noopener" aria-label="note"><svg width="20" height="20" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="6" fill="currentColor"/><path d="M7.4 16.6V8.9h2.28v1.05c.5-.79 1.35-1.24 2.42-1.24 1.86 0 2.94 1.16 2.94 3.13v4.76h-2.35v-4.31c0-1.06-.5-1.63-1.42-1.63-.94 0-1.52.63-1.52 1.7v4.24z" fill="#f8fafb"/></svg></a></div>
+</aside>
+</main>
+<aside class="art-side" aria-label="サイドバー">
+  <section class="side-box">
+    <h2 class="side-h">カテゴリ</h2>
+    <ul class="side-cats"><li><a href="/media/plan/"><span>プランと費用</span><span class="count">21</span></a></li><li><a href="/media/kyujin/"><span>求人票</span><span class="count">25</span></a></li><li><a href="/media/scout/"><span>スカウト文面</span><span class="count">25</span></a></li><li><a href="/media/role/" class="on"><span>職種別</span><span class="count">71</span></a></li><li><a href="/media/industry/"><span>業界・規模・地域</span><span class="count">76</span></a></li><li><a href="/media/trouble/"><span>困りごと</span><span class="count">40</span></a></li><li><a href="/media/unyou/"><span>日々の運用</span><span class="count">45</span></a></li></ul>
+  </section>
+  <div class="art-side__sticky">
+    <section class="side-box">
+      <h2 class="side-h">職種別の新着記事</h2>
+      <ul class="side-mini"><li><a href="/media/gr-dk-job3-construction/"><span class="thumb"><img src="/images/media/gr-dk-job3-construction.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="side-mini__t">施工管理の採用にGreen運用代行は合うか</span></a></li><li><a href="/media/gr-dk-job3-consultant/"><span class="thumb"><img src="/images/media/gr-dk-job3-consultant.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="side-mini__t">経営コンサル経験者のスカウト代行は、入社後に自分で動かす仕事を書く</span></a></li><li><a href="/media/gr-dk-job3-cxo/"><span class="thumb"><img src="/images/media/gr-dk-job3-cxo.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="side-mini__t">COO・CFO採用の代行には、社長が手放す仕事を先に渡す</span></a></li><li><a href="/media/gr-dk-job3-manager/"><span class="thumb"><img src="/images/media/gr-dk-job3-manager.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="side-mini__t">管理職採用をGreen代行に頼む前に、部下の人数と決裁の範囲を決める</span></a></li><li><a href="/media/gr-dk-job3-mfg-eng/"><span class="thumb"><img src="/images/media/gr-dk-job3-mfg-eng.jpg" alt="" loading="lazy" decoding="async" width="1200" height="630"></span><span class="side-mini__t">製造業の技術職をGreenで採るか</span></a></li></ul>
+      <p class="more"><a href="/media/role/">もっと見る →</a></p>
+    </section>
+    <section class="side-cta">
+      <p class="side-cta__lead">GreenでのIT・Web職の採用、手が回っていますか</p>
+      <p class="side-cta__sub">相談無料・営業のお電話はしません・契約期間の縛りなし</p>
+      <a class="btn btn-primary" href="#consult" data-cta="side">Greenでの採用を無料で相談 →</a>
+    </section>
+  </div>
+</aside>
+</div>
+<div class="sticky-cta" hidden>
+  <p>Greenでの採用を無料で相談<span>2プラン・相談だけでもOK</span></p>
+  <a href="#consult" data-cta="sticky">相談する</a>
+  <button type="button" class="sticky-cta__x" aria-label="閉じる">×</button>
+</div><footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <div class="foot-brand">株式会社エージェントベスト</div>
+        <div style="margin-top:6px">Green運用代行</div>
+      </div>
+      <div class="foot-links">
+        <a href="/">Green運用代行</a>
+        <a href="/#price">料金</a>
+        <a href="/media/">記事トップ</a>
+        <a href="/media/all/">記事一覧</a>
+        <a href="https://saiyo-media.agent-best.net/">採用メディア（ほかの求人媒体）</a>
+        <a href="/media/plan/">プランと費用</a>
+        <a href="/media/kyujin/">求人票</a>
+        <a href="/media/scout/">スカウト文面</a>
+        <a href="/media/role/">職種別</a>
+        <a href="/media/industry/">業界・規模・地域</a>
+        <a href="/media/trouble/">困りごと</a>
+        <a href="/media/unyou/">日々の運用</a>
+        <a href="/?from=media-footer#contact" data-cta="footer">お問い合わせ</a>
+        <a href="https://www.agent-best.net/" target="_blank" rel="noopener">運営会社</a>
+      </div>
+    </div>
+    <div class="foot-copy">「Green」は株式会社アトラエのサービスです。当社はGreenの運用を代行する会社であり、Greenの運営者ではありません。<br>運営：株式会社エージェントベスト（有料職業紹介事業 許可番号 13-ユ-316964）</div>
+  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://lp.engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://saiyo-media.agent-best.net/service/scout/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://greenunyou.com/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://saiyo-media.agent-best.net/service/infra/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+</footer>
+<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="greenunyou" data-mode="business" data-label="Green運用代行（greenunyou.com）"></script><!-- ab-chat:end -->
+</body>
+</html>
